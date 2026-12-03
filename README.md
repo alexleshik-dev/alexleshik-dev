@@ -9,10 +9,10 @@ Python-разработчик: FastAPI, телеграм-боты, LLM-инте�
 
 | Проект | Что это | Стек |
 |---|---|---|
-| [ai-school-rag](https://github.com/alexpopov1998333-droid/ai-school-rag) | ИИ-администратор онлайн-школы: ответы по материалам курса, эскалация на человека, 42 теста | FastAPI, aiogram 3, SQLAlchemy, numpy |
-| [rental-ai-agent](https://github.com/alexpopov1998333-droid/rental-ai-agent) | Агент подбора жилья: диалог, расчёт цены, заявка, кабинет менеджера, 81 тест | FastAPI, Vue 3, PostgreSQL |
-| [jarvis-panel](https://github.com/alexpopov1998333-droid/jarvis-panel) | Панель управления сервером: терминал в браузере, сервисы, логи, PWA, 56 тестов | FastAPI, WebSocket, xterm.js |
-| [youtube-channel-analyzer](https://github.com/alexpopov1998333-droid/youtube-channel-analyzer) | Анализ YouTube-каналов без API-ключей: сбор, обложки, свободные фразы, 114 тестов | FastAPI, SQLite, InnerTube |
+| [ai-school-rag](https://github.com/alexleshik-dev/ai-school-rag) | ИИ-администратор онлайн-школы: ответы по материалам курса, эскалация на человека, 42 теста | FastAPI, aiogram 3, SQLAlchemy, numpy |
+| [rental-ai-agent](https://github.com/alexleshik-dev/rental-ai-agent) | Агент подбора жилья: диалог, расчёт цены, заявка, кабинет менеджера, 81 тест | FastAPI, Vue 3, PostgreSQL |
+| [jarvis-panel](https://github.com/alexleshik-dev/jarvis-panel) | Панель управления сервером: терминал в браузере, сервисы, логи, PWA, 56 тестов | FastAPI, WebSocket, xterm.js |
+| [youtube-channel-analyzer](https://github.com/alexleshik-dev/youtube-channel-analyzer) | Анализ YouTube-каналов без API-ключей: сбор, обложки, свободные фразы, 114 тестов | FastAPI, SQLite, InnerTube |
 
 ## Стек
 
@@ -22,7 +22,7 @@ Docker, Linux, systemd, LLM API (OpenAI, Claude, Gemini, DeepSeek), RAG, про�
 ## Контакты
 
 - Telegram: [@alexleshik](https://t.me/alexleshik)
-- Портфолио: https://alexpopov1998333-droid.github.io/portfolio
+- Портфолио: https://alexleshik-dev.github.io/portfolio
 - Почта: alex-popov1998333@yandex.ru
 
 Ищу первую коммерческую роль в команде, где есть код-ревью и продакшн.
