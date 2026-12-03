@@ -22,7 +22,7 @@ Docker, Linux, systemd, LLM API (OpenAI, Claude, Gemini, DeepSeek), RAG, про�
 ## Контакты
 
 - Telegram: [@alexleshik](https://t.me/alexleshik)
-- Портфолио: https://portfolio.150-241-66-186.nip.io
+- Портфолио: https://alexpopov1998333-droid.github.io/portfolio
 - Почта: alex-popov1998333@yandex.ru
 
 Ищу первую коммерческую роль в команде, где есть код-ревью и продакшн.
